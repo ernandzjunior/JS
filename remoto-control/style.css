@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: #1a1d24;
+  color: #eee;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.sala {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 2rem;
+}
+
+/* ---------- TV ---------- */
+.tv {
+  background: #0b0c10;
+  border: 10px solid #2c313c;
+  border-radius: 12px;
+  padding: 12px;
+  position: relative;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.tela {
+  width: min(420px, 70vw);
+  aspect-ratio: 16 / 9;
+  background: radial-gradient(circle at 30% 20%, #2b5876, #0f2027);
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+  transition: background 0.3s;
+}
+
+.tela.desligada {
+  background: #000;
+  color: #333;
+}
+
+.info-canal {
+  font-size: 0.9rem;
+  color: #7fd4a0;
+  font-weight: bold;
+  text-align: right;
+}
+
+.conteudo {
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.barra-volume {
+  font-size: 0.85rem;
+  color: #9fc5e8;
+  font-family: monospace;
+}
+
+.led {
+  position: absolute;
+  bottom: -4px;
+  right: 20px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #402020;
+}
+
+.led.aceso {
+  background: #2ecc71;
+  box-shadow: 0 0 8px #2ecc71;
+}
+
+/* ---------- Controle remoto ---------- */
+.controle {
+  background: #2c313c;
+  border-radius: 24px;
+  padding: 1.5rem 1.2rem;
+  width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+
+.grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.rotulo {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #8a93a5;
+}
+
+.btn {
+  background: #3d4454;
+  color: #eee;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: transform 0.05s, background 0.2s;
+}
+
+.btn:hover {
+  background: #4d566b;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.btn-power {
+  background: #c0392b;
+  font-size: 1.3rem;
+  border-radius: 50%;
+  width: 52px;
+  height: 52px;
+  align-self: center;
+}
+
+.btn-power:hover {
+  background: #e74c3c;
+}
+
+.numeros {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.4rem;
+}

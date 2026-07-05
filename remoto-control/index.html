@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Controle Remoto — Estudo de JS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="sala">
+    <!-- TV -->
+    <section class="tv" id="tv">
+      <div class="tela desligada" id="tela">
+        <div class="info-canal" id="infoCanal"></div>
+        <div class="conteudo" id="conteudo">TV desligada</div>
+        <div class="barra-volume" id="barraVolume"></div>
+      </div>
+      <div class="led" id="led"></div>
+    </section>
+
+    <!-- Controle remoto -->
+    <section class="controle">
+      <button class="btn btn-power" id="btnPower" title="Ligar/Desligar">⏻</button>
+
+      <div class="grupo">
+        <span class="rotulo">Canal</span>
+        <button class="btn" id="btnCanalMais">CH +</button>
+        <button class="btn" id="btnCanalMenos">CH −</button>
+      </div>
+
+      <div class="grupo">
+        <span class="rotulo">Volume</span>
+        <button class="btn" id="btnVolumeMais">VOL +</button>
+        <button class="btn" id="btnVolumeMenos">VOL −</button>
+        <button class="btn btn-mudo" id="btnMudo">🔇 Mudo</button>
+      </div>
+
+      <div class="grupo numeros" id="teclado">
+        <button class="btn num" data-numero="1">1</button>
+        <button class="btn num" data-numero="2">2</button>
+        <button class="btn num" data-numero="3">3</button>
+        <button class="btn num" data-numero="4">4</button>
+        <button class="btn num" data-numero="5">5</button>
+        <button class="btn num" data-numero="6">6</button>
+        <button class="btn num" data-numero="7">7</button>
+        <button class="btn num" data-numero="8">8</button>
+        <button class="btn num" data-numero="9">9</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="controle-remoto.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
